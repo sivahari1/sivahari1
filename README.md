@@ -16,7 +16,7 @@
 
 # 👋 About Me
 
-I study when machine learning models can be trusted, especially on medical data collected at different hospitals. My Ph.D. (M. S. Ramaiah University of Applied Sciences, 2023) covered machine learning for functional MRI, and I have 14 years of engineering teaching experience. I also hold an AICTE QIP-PG certificate in AI and machine learning from IIIT Nagpur (2025).
+I study when machine learning models can be trusted, especially on medical data collected at different hospitals. My Ph.D. (M. S. Ramaiah University of Applied Sciences, 2023) covered machine learning for functional MRI, and I have spent 18+ years in teaching and research since 2008. I also hold an AICTE QIP-PG certificate in AI and machine learning from IIIT Nagpur (2025).
 
 ### Current Focus
 - Conformal prediction that holds up at hospitals the model has never seen
