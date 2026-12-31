@@ -16,7 +16,7 @@
 
 # 👋 About Me
 
-I study when machine learning models can be trusted, especially on medical data collected at different hospitals. My Ph.D. (M. S. Ramaiah University of Applied Sciences, 2023) covered machine learning for functional MRI, and I have more than 13 years of engineering teaching experience. I also hold an AICTE QIP-PG certificate in AI and machine learning from IIIT Nagpur (2025).
+I study when machine learning models can be trusted, especially on medical data collected at different hospitals. My Ph.D. (M. S. Ramaiah University of Applied Sciences, 2023) covered machine learning for functional MRI, and I have 14 years of engineering teaching experience. I also hold an AICTE QIP-PG certificate in AI and machine learning from IIIT Nagpur (2025).
 
 ### Current Focus
 - Conformal prediction that holds up at hospitals the model has never seen
@@ -123,7 +123,6 @@ Predicts which research trajectories are likely to stall, using public OpenAlex 
 
 - *SiteGuard-CP: Auditing and Repairing Conformal Coverage of Autism Connectome Classifiers at Unseen Acquisition Sites.* International Conference on Computing and Artificial Intelligence for E-health Systems, NIT Goa.
 - *Agent-Guided Pipeline Search for fMRI Task Decoding: A Simulation-Validated Framework and Real-Data Evaluation Protocol.* IEEE INDICON 2026, Chennai.
-- *The Limits of Cost-Aware Conformal Routing for Reliable Waste Sorting.* IEEE CICT 2026, IIITDM Kurnool.
 
 **Published**
 
