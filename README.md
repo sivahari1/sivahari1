@@ -1,7 +1,7 @@
 <h1 align="center">Dr. J. Siva Ramakrishna</h1>
 
 <p align="center">
-  Machine learning researcher and educator<br/>
+  Associate Professor • Machine learning researcher<br/>
   Conformal prediction • Medical imaging • Uncertainty quantification<br/>
   G. Pulla Reddy Engineering College, Kurnool, India
 </p>
@@ -16,7 +16,7 @@
 
 # 👋 About Me
 
-I study when machine learning models can be trusted, especially on medical data collected at different hospitals. My Ph.D. (M. S. Ramaiah University of Applied Sciences, 2023) covered machine learning for functional MRI, and I have more than 12 years of engineering teaching experience.
+I study when machine learning models can be trusted, especially on medical data collected at different hospitals. My Ph.D. (M. S. Ramaiah University of Applied Sciences, 2023) covered machine learning for functional MRI, and I have more than 13 years of engineering teaching experience. I also hold an AICTE QIP-PG certificate in AI and machine learning from IIIT Nagpur (2025).
 
 ### Current Focus
 - Conformal prediction that holds up at hospitals the model has never seen
@@ -32,7 +32,7 @@ I study when machine learning models can be trusted, especially on medical data 
 Rotation averaging for structure-from-motion that returns calibrated error bounds for each camera along with the rotations. The repository regenerates every table and figure in the paper, submitted to *Image and Vision Computing* (2026).
 
 ### [SiteGuard-CP](https://github.com/sivahari1/SiteGuard-CP)
-Tests whether a "90% coverage" guarantee survives at a new hospital. Across 18 held-out ABIDE I sites, the two label-free repairs cut the number of sites below 85% coverage from 3 to 0, with slightly larger prediction sets.
+Tests whether a "90% coverage" guarantee survives at a new hospital. Across 18 held-out ABIDE I sites, the two label-free repairs cut the number of sites below 85% coverage from 3 to 0, with slightly larger prediction sets. The paper is accepted at the International Conference on Computing and Artificial Intelligence for E-health Systems, NIT Goa (2026).
 
 ### [Coverage Shortfall Decomposition](https://github.com/sivahari1/coverage-shortfall-decomposition)
 Shows, for each site, how much lost coverage reweighting could repair and how much needs labelled data from that site. Installable Python package with tests and a one-minute demo.
@@ -66,19 +66,28 @@ Predicts which research trajectories are likely to stall, using public OpenAlex 
 **Languages**
 
 ![Python](https://img.shields.io/badge/Python-black?logo=python)
+![Java](https://img.shields.io/badge/Java-black?logo=openjdk)
 ![TypeScript](https://img.shields.io/badge/TypeScript-black?logo=typescript)
 ![JavaScript](https://img.shields.io/badge/JavaScript-black?logo=javascript)
-![MATLAB](https://img.shields.io/badge/MATLAB-black)
 ![LaTeX](https://img.shields.io/badge/LaTeX-black?logo=latex)
 
 **Machine learning**
 
 ![PyTorch](https://img.shields.io/badge/PyTorch-black?logo=pytorch)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-black?logo=tensorflow)
+![Keras](https://img.shields.io/badge/Keras-black?logo=keras)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-black?logo=scikitlearn)
 ![XGBoost](https://img.shields.io/badge/XGBoost-black)
 ![pandas](https://img.shields.io/badge/pandas-black?logo=pandas)
 ![NumPy](https://img.shields.io/badge/NumPy-black?logo=numpy)
 ![SciPy](https://img.shields.io/badge/SciPy-black?logo=scipy)
+
+**Brain imaging, signals and quantum**
+
+![nilearn](https://img.shields.io/badge/nilearn-black)
+![MNE-Python](https://img.shields.io/badge/MNE--Python-black)
+![FSL](https://img.shields.io/badge/FSL-black)
+![Qiskit](https://img.shields.io/badge/Qiskit-black?logo=qiskit)
 
 **Web**
 
@@ -110,9 +119,26 @@ Predicts which research trajectories are likely to stall, using public OpenAlex 
 
 # 📚 Selected Publications
 
+**Accepted in 2026**
+
+- *SiteGuard-CP: Auditing and Repairing Conformal Coverage of Autism Connectome Classifiers at Unseen Acquisition Sites.* International Conference on Computing and Artificial Intelligence for E-health Systems, NIT Goa.
+- *Agent-Guided Pipeline Search for fMRI Task Decoding: A Simulation-Validated Framework and Real-Data Evaluation Protocol.* IEEE INDICON 2026, Chennai.
+- *The Limits of Cost-Aware Conformal Routing for Reliable Waste Sorting.* IEEE CICT 2026, IIITDM Kurnool.
+
+**Published**
+
 - *Development of explainable machine intelligence models for heart sound abnormality detection.* Indonesian Journal of Electrical Engineering and Computer Science, 2024.
 - *Classification of cognitive states using clustering-split time series framework.* Computer Assisted Methods in Engineering and Science, 2024.
 - *Classification of cognitive state using task-specific connectivity features.* Engineering, Technology & Applied Science Research, 2023.
 - *Causal connectivity based classification of functional MRI data.* IEEE INDICON, 2021.
 
 [Full list on Google Scholar](https://scholar.google.com/citations?user=P7l0TlkAAAAJ&hl=en)
+
+---
+
+# 🏆 Student Mentoring
+
+Teams I guided have won:
+
+- 1st prize, semifinal round, National Level Amaravati Quantum Valley Hackathon 2025
+- 2nd prize, AP Space Summit Rocketry Challenge 2026
